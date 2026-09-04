@@ -1,0 +1,9 @@
+/node_modules
+/.next/
+/out/
+/build
+.env*.local
+npm-debug.log*
+.DS_Store
+*.pem
+next-env.d.ts
